@@ -4,7 +4,7 @@
  
 A voice-first, multilingual AI companion that delivers trusted maternal and child health guidance to pregnant women, new mothers, and families in underserved India — from pregnancy through infant care (0–2 years).
  
-🔗 **Live MVP:** [maaai.in](https://www.maaai.in/)
+🔗 **Live MVP:** [maaai.in](https://www.maaai.in/) 🔗 **Demo Video:** [Demo](https://drive.google.com/file/d/1xTYQ9Q8MBi329I_A2QPEiAWhtXJJ6WlH/view?usp=sharing)
  
 > **Product Management Capstone Project** · BITS School of Management (BITSoM) · 2026
  
